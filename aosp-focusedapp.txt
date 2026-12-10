@@ -1,0 +1,4 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  mFocusedApp=ActivityRecord{2d1f4b0 u0 com.google.android.gm/.ConversationListActivity t45}
+  mCurrentFocus=Window{5a91c2 u0 com.google.android.gm/com.google.android.gm.ConversationListActivity}

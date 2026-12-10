@@ -1,0 +1,9 @@
+# the log of the watchdog
+rejoin.log
+
+# the game that was chosen and the state of the running watchdog
+config/
+
+# what is left over from a test run
+*.tmp
+*.swp

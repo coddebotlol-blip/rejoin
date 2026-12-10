@@ -1,0 +1,16 @@
+{
+  "games": {
+    "Blox Fruits": 2753915549,
+    "Vanguards Embers of Justice": 16146832113,
+    "Bee Swarm Simulator": 1537690962
+  },
+  "poll_interval": 25,
+  "grace_seconds": 3,
+  "min_launch_gap": 20,
+  "notification_watch": false,
+  "notification_interval": 5,
+  "detect_method": "auto",
+  "roblox_package": "com.roblox.client",
+  "relaunch_mode": "always",
+  "deep_link": "roblox://placeId=%s"
+}

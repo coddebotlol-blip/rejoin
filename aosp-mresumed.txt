@@ -1,0 +1,4 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  mResumedActivity: ActivityRecord{7f6df99 u0 com.sample.app/.feature.SampleActivity t92}
+  mFocusedActivity=ActivityRecord{7f6df99 u0 com.sample.app/.feature.SampleActivity t92}

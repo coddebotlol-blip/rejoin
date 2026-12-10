@@ -1,0 +1,9 @@
+﻿ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+      topResumedActivity=ActivityRecord{26db4bd u0 com.sec.android.app.launcher/.activities.LauncherActivity t2133}
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{26db4bd u0 com.sec.android.app.launcher/.activities.LauncherActivity t2133}
+  ResumedActivity: ActivityRecord{26db4bd u0 com.sec.android.app.launcher/.activities.LauncherActivity t2133}
+  mCurrentFocus=Window{8cac416 u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}
+  mFocusedApp=ActivityRecord{26db4bd u0 com.sec.android.app.launcher/.activities.LauncherActivity t2133}
+    mFocusedWindow=Window{8cac416 u0 com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity}

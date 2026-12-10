@@ -1,0 +1,9 @@
+﻿ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+    topResumedActivity=ActivityRecord{43d4a56 u0 com.roblox.client/.ActivityNativeMain t2365}
+  Resumed activities in task display areas (from top to bottom):
+    Resumed: ActivityRecord{43d4a56 u0 com.roblox.client/.ActivityNativeMain t2365}
+  ResumedActivity: ActivityRecord{43d4a56 u0 com.roblox.client/.ActivityNativeMain t2365}
+  mCurrentFocus=Window{f2827c0 u0 com.roblox.client/com.roblox.client.ActivityNativeMain}
+  mFocusedApp=ActivityRecord{43d4a56 u0 com.roblox.client/.ActivityNativeMain t2365}
+    mFocusedWindow=Window{f2827c0 u0 com.roblox.client/com.roblox.client.ActivityNativeMain}

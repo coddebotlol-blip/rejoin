@@ -1,0 +1,1 @@
+Permission Denial: can't dump ActivityManager from from pid=4821, uid=10231 due to missing android.permission.DUMP permission
